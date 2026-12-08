@@ -1,4 +1,18 @@
-![Yash Trivedi, Full-stack developer, React / Node.js / SQL](./assets/profile-banner.svg)
+<h1 align="center">
+  <img src="./assets/yash-intro.svg" alt="Hi, I'm Yash!" width="550">
+</h1>
+
+<h2 align="center">Full-Stack Developer</h2>
+
+<p align="center">React frontends · Node.js APIs · Database-driven apps</p>
+
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="JavaScript, React, Node.js, Express, Python, Git and GitHub" width="430">
+</p>
+
+<p align="center">
+  <img src="./assets/coder-illustration.svg" alt="Illustration of a developer wearing orange headphones and coding on a sticker-covered laptop" width="475">
+</p>
 
 ## About me
 
@@ -15,7 +29,7 @@ A full-stack ticketing app for logging complaints, tracking status, and resolvin
 A messaging app built with React and Socket.IO, with JWT authentication and MongoDB message storage.
 
 **Agnivridhi CRM**  
-I built React and Node.js workflows for managing client records and generating PDF agreements from document templates. The company code isn't shared here.
+React and Node.js CRM work, including client-record workflows and template-based PDF agreements.
 
 ## Toolkit
 

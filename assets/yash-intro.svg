@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="105" viewBox="0 0 660 105" role="img" aria-labelledby="t">
+<title id="t">Hi, I'm Yash!</title><defs><linearGradient id="br" x2="1" y2="1"><stop stop-color="#159fd0"/><stop offset="1" stop-color="#43b9ff"/></linearGradient></defs>
+<g fill="none" stroke="#39b9f3" stroke-width="3" stroke-linecap="round"><path d="m110 40-11 10 11 10m440-20 11 10-11 10" opacity=".65"/></g>
+<text x="330" y="65" text-anchor="middle" fill="url(#br)" font-family="DejaVu Sans,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2">Hi, I'm Yash!</text>
+<path d="M281 89h98" stroke="#38bdf8" opacity=".55" stroke-width="3" stroke-linecap="round"/>
+</svg>
