@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 1280 336" role="img" aria-labelledby="title desc">
+  <title id="title">Yash Trivedi | Full-stack developer</title>
+  <desc id="desc">A dark navy developer banner with a mint network diagram and a React, Node.js, and SQL technology line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B1322"/><stop offset="1" stop-color="#162440"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#89F2DA"/><stop offset="1" stop-color="#8AABFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#536585" stroke-width="1" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1278" height="334" rx="28" fill="url(#bg)" stroke="#344B6D" stroke-width="2"/>
+  <path d="M811 2H1252Q1278 2 1278 28V308Q1278 334 1252 334H756Z" fill="url(#grid)"/>
+  <path d="M811 2 756 334" stroke="#314966" stroke-width="2" opacity=".55"/>
+  <rect x="64" y="52" width="310" height="38" rx="19" fill="#132B3A" stroke="#376B6A"/>
+  <circle cx="86" cy="71" r="4" fill="#8FEED9"/>
+  <text x="103" y="77" fill="#A7F1DF" font-family="Liberation Mono,monospace" font-size="17" font-weight="700" letter-spacing="1">DEVELOPER PORTFOLIO</text>
+  <text x="61" y="168" fill="#F5F8FF" font-family="DejaVu Sans,sans-serif" font-size="73" font-weight="700">Yash Trivedi</text>
+  <text x="66" y="225" fill="#C8D6F1" font-family="DejaVu Sans,sans-serif" font-size="34">Full-stack developer</text>
+  <path d="M67 254H674" stroke="#3A5578" stroke-width="1"/>
+  <text x="66" y="287" fill="#96E7D7" font-family="Liberation Mono,monospace" font-size="20">REACT  /  NODE.JS  /  SQL</text>
+  <g fill="none" stroke="url(#trace)" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M841 168H891L924 135H965M1045 135H1083L1129 89H1200M1045 135H1126L1180 168H1211M1005 175V207L1050 254H1177M965 135V207L923 248H861" opacity=".82"/>
+    <path d="M967 96H1044V175H967Z" fill="#11273A"/>
+    <path d="M992 122L979 136L992 150M1019 122L1032 136L1019 150M1011 117L1000 155" stroke-linecap="round"/>
+    <circle cx="841" cy="168" r="5" fill="#0E1B31"/><circle cx="1200" cy="89" r="5" fill="#0E1B31"/>
+    <circle cx="1211" cy="168" r="5" fill="#0E1B31"/><circle cx="1177" cy="254" r="5" fill="#0E1B31"/>
+    <circle cx="861" cy="248" r="5" fill="#0E1B31"/>
+  </g>
+  <circle cx="924" cy="135" r="4" fill="#9EF4E2"/><circle cx="1126" cy="135" r="4" fill="#A5BDFF"/>
+</svg>
